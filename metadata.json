@@ -1,0 +1,6 @@
+{
+  "name": "FinFlow · Transaction Execution",
+  "description": "An AI-powered Transaction Execution Assistant orchestrating Payables, Approval, and Reconciliation agents across the End-to-End P2P cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
